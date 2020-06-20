@@ -87,33 +87,33 @@
            1. Crear subclase Hueco/piso falso 
 
 1. Yo como usuario quiero una interfaz grafica llamativa para tener una mejor experiencia de usuario.
-    1. Diseño de personaje
-           1. Animacion
-           1. Sprite
-           1. Sonido
-    1. Diseño de espectro
-           1. Animacion
-           1. Sprite
-           1. Sonido
-    1. Diseño de enemigos
-           1. Animacion
-           1. Sprite
-           1. Sonido
-    1. Diseño de jefe
-           1. Animacion
-           1. Sprite
-           1. Sonido
-    1. Diseño de objetos
-           1. Animacion
-           1. Sprite
-           1. Sonido
-    1. Diseño de escenario
-           1. Sprite
-           1. Sonido
-           1. Musica
-    1. Diseño de zonas
-           1. Animacion
-           1. Sprite
-           1. Sonido
+     1. Diseño de personaje
+          1. Animacion
+          1. Sprite
+          1. Sonido
+     1. Diseño de espectro
+          1. Animacion
+          1. Sprite
+          1. Sonido
+     1. Diseño de enemigos
+          1. Animacion
+          1. Sprite
+          1. Sonido
+     1. Diseño de jefe
+          1. Animacion
+          1. Sprite
+          1. Sonido
+     1. Diseño de objetos
+          1. Animacion
+          1. Sprite
+          1. Sonido
+     1. Diseño de escenario
+          1. Sprite
+          1. Sonido
+          1. Musica
+     1. Diseño de zonas
+          1. Animacion
+          1. Sprite
+          1. Sonido
 
  
