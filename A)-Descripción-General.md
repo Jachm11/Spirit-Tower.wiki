@@ -24,6 +24,9 @@ Los espectros se dividen en tres tipos:
 * **Jarrones:** los jarrones tienen corazones, al ser golpeados sale su contenido 
 * **Cofres:** Contienen tesoros 
 
+##Torre
+
+Cada piso de la torre tiene una serie de trampas para presentar un reto al jugar y permitir a los espectros patrullar una ruta defenida. Tambien tiene zonas seguras donde el jugador puede escapar de lo espectros.
 
 
 
