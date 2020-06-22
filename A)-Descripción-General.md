@@ -2,7 +2,7 @@
 
 ## Descripción General
 Spirit Tower es un videojuego de aventura cuyo fin es investigar un terreno con recompensas para llegar al piso más alto de la torre y desafiar al jefe. 
-A lo largo de la partida se recorren cinco niveles antes de llegar al jefe final. El juego consta de un servidor que contiene la información de la partida, al servidor el cliente, es este caso el jugador que solicita y envía la información a este.
+A lo largo de la partida se recorren cuatro niveles antes de llegar al jefe final. El juego consta de un servidor que contiene la información de la partida, al servidor el cliente, es este caso el jugador que solicita y envía la información a este.
 
 ## Jugador
 El jugador tiene tres vidas (corazones), un puntaje, un escudo y una espada para combatir contra los enemigos. El jugador puede movilizarse a lo largo del mapa, escapando de los enemigos, y evitando las distintas trampas que se encuentran distribuidas en el mapa.
@@ -19,4 +19,11 @@ Los espectros se dividen en tres tipos:
 ### Enemigos Simples
 * **Ojo Espectral:** no hacen daño, pero tienen un rango de visión donde si el jugador se encuentra dentro de este, alerta a los espectros cercanos.
 * **Ratones:** se mueven de manera aleatoria y los espectros le temen.
+
+## Objetos 
+* **Jarrones:** los jarrones tienen corazones, al ser golpeados sale su contenido 
+* **Cofres:** Contienen tesoros 
+
+
+
 
