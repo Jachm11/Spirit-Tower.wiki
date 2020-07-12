@@ -116,4 +116,10 @@
           1. Sprite
           1. Sonido
 
+# Features
+
+* Jugabilidad y movimiento a lo largo de un mapa
+* Enemigos y objetos que dificultan el avance del jugador
+* Un Jefe que de cierre al juego.
+* Distribución del juego por medio de pisos.
  
