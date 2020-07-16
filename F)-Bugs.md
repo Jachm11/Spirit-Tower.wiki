@@ -1,0 +1,4 @@
+A continuación se describen ciertos problemas que se presentaron a lo largo del proyecto y como se solucionaron.
+
+* **Movimiento continuo:**  los enemigos y el jugador al colisionar los unos con los otros se desplazaban infinitamente en dirección a la fuerza aplicada. Para solucionar este error se optó crear una variable de tiempo, que después de cierto tiempo transcurrido los objetos tuvieran una velocidad de 0.
+* **Animación de obtener una moneda:**  el jugador entraba en la animación de obtener una moneda al entrar en la zona segura. Para solucionarlo antes de entrar a la animación se verifica que el estado del jugador sea el de interactuar y que verdaderamente este levantando un objeto de no ser así no se ejecuta la animación.
